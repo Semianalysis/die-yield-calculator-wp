@@ -64,6 +64,7 @@
     "node-forge": "1.4.4",
     "terser": "5.51.3",
     "follow-redirects": "1.16.2",
-    "axios": "1.21.0"
+    "axios": "1.21.0",
+    "postcss-selector-parser": "6.1.6"
   }
 }
